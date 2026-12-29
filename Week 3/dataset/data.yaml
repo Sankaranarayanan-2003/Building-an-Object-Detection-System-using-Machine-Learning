@@ -1,0 +1,14 @@
+path: .
+
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 5
+
+names:
+  0: auto rickshaw
+  1: bus
+  2: car
+  3: motorbike
+  4: truck
